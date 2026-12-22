@@ -1,6 +1,6 @@
 # Complete Resolution of Open Problem 17 (Basheer–Ahmad–Ali 2022)
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5016](https://img.shields.io/badge/unsolved--science-PR%20%235016-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5016)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5016](https://img.shields.io/badge/unsolved--science-PR%20%235016-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5016) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542841.svg)](https://doi.org/10.5281/zenodo.25542841)
 
 ## Problem Statement
 
@@ -45,3 +45,9 @@ Let $`K \hookrightarrow F`$ be any field extension (e.g. $`\mathbb{Q} \subseteq 
 lean NeutrosophicAlgebraic.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542841](https://doi.org/10.5281/zenodo.25542841)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542840](https://doi.org/10.5281/zenodo.25542840)
+- **Zenodo Record:** https://zenodo.org/record/25542841
